@@ -1,0 +1,66 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Phone, Truck, Stethoscope, Activity } from "lucide-react";
+import { motion } from "framer-motion";
+
+export default function PharmacyWebsite() {
+  return (
+    <div className="min-h-screen bg-green-50 text-gray-800 p-4">
+      {/* Header */}
+      <header className="text-center py-10">
+        <motion.h1 
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="text-4xl font-bold text-green-700"
+        >
+          صيدلية أمثال الجديدة
+        </motion.h1>
+        <p className="mt-2 text-lg">صحتك تهمنا - خدمة 24 ساعة</p>
+        <p className="text-sm text-gray-600">01010919640</p>
+      </header>
+
+      {/* Services */}
+      <div className="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto">
+        <Card>
+          <CardContent className="p-6 text-center">
+            <Truck className="mx-auto text-green-600" size={40} />
+            <h2 className="text-xl font-semibold mt-2">توصيل مجاني</h2>
+            <p>خدمة توصيل سريعة لجميع المناطق</p>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardContent className="p-6 text-center">
+            <Stethoscope className="mx-auto text-green-600" size={40} />
+            <h2 className="text-xl font-semibold mt-2">استشارات طبية</h2>
+            <p>نقدم استشارات دوائية مجانية</p>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardContent className="p-6 text-center">
+            <Activity className="mx-auto text-green-600" size={40} />
+            <h2 className="text-xl font-semibold mt-2">قياس ضغط وسكر</h2>
+            <p>خدمة منزلية لقياس الضغط والسكر</p>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardContent className="p-6 text-center">
+            <Phone className="mx-auto text-green-600" size={40} />
+            <h2 className="text-xl font-semibold mt-2">اتصل بنا</h2>
+            <p>01010919640</p>
+            <Button className="mt-3 bg-green-600 hover:bg-green-700">
+              اتصل الآن
+            </Button>
+          </CardContent>
+        </Card>
+      </div>
+
+      {/* Footer */}
+      <footer className="text-center mt-10 text-sm text-gray-500">
+        © جميع الحقوق محفوظة - صيدلية أمثال الجديدة
+      </footer>
+    </div>
+  );
+}
